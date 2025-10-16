@@ -1,0 +1,19 @@
+{
+ "commands": {
+ "commands": [
+   {
+     "ExerciseCommand": {
+       "templateId": "2fa7fec894ed2f78a52c03d35cd2bbd283dd2f415fd6bf40510c50a6445bbd2b:Iou:IouTransfer",
+       "contractId": "004e7693cdafc7e925e14eb5416c32d70c90f3cfeb252c8e5659e59a9697b3c397ca11122034c0895ea3eb398014b0d4c2aef2ae9a8ca7834cec5ae5b62b0c96c977854c02",
+       "choice": "IouTransfer_Accept",
+       "choiceArgument": {}
+     }
+   }
+ ],
+ "userId": "alice-user",
+ "commandId": "alice-accept-eur-transfer",
+ "actAs": [
+   "Alice::1220c2ed8401363794d32ad954d9169bb0b8e993df48dd45b2b890b2ac6f4d37a150"
+ ]
+}
+}

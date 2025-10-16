@@ -1,0 +1,21 @@
+{
+  "commands": {
+    "commands": [
+      {
+        "ExerciseCommand": {
+          "templateId": "2fa7fec894ed2f78a52c03d35cd2bbd283dd2f415fd6bf40510c50a6445bbd2b:Iou:Iou",
+          "contractId": "00cca4b4451747bcc58250ebdb320a79a3922746401a5e639394d2f84cfa2f23c4ca111220ee104e8b2aa988500dc8e5766fd0a04ee397fdf99016a2b72a87c6fdcdba3743",
+          "choice": "Iou_AddObserver",
+          "choiceArgument": {
+            "newObserver": "Bob::1220c2ed8401363794d32ad954d9169bb0b8e993df48dd45b2b890b2ac6f4d37a150"
+          }
+        }
+      }
+],
+"userId": "alice-user",
+    "commandId": "iou-disclosure-split-1",
+    "actAs": [
+      "Alice::1220c2ed8401363794d32ad954d9169bb0b8e993df48dd45b2b890b2ac6f4d37a150"
+]
+}
+}

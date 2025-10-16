@@ -1,0 +1,21 @@
+{
+ "commands": {
+   "commands": [
+     {
+       "ExerciseCommand": {
+         "templateId": "2fa7fec894ed2f78a52c03d35cd2bbd283dd2f415fd6bf40510c50a6445bbd2b:IouTrade:IouTrade",
+         "contractId": "003b25d40cecf63451532c8ca553c764b65b154a7cb54a68dc9f578235d91443faca111220892b9afca3eb7610e959b99f4ce3f0cb36beb556a3f02396bbada9a36ea96849",
+         "choice": "IouTrade_Accept",
+         "choiceArgument": {
+           "quoteIouCid": "0020afacece979abf500377ed466033a3ecb48a431b6a58d7660f136d0df3e4d4fca111220d4c4dc0fea9db77a6265df94f598c616135ec7fdab0a13c82af4f20685d555c2"
+         }
+       }
+     }
+   ],
+   "userId": "bob-user",
+   "commandId": "trade-acceptance-1",
+   "actAs": [
+     "Bob::1220c2ed8401363794d32ad954d9169bb0b8e993df48dd45b2b890b2ac6f4d37a150"
+   ]
+ }
+}

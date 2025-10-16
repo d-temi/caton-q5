@@ -1,0 +1,27 @@
+{
+  "commands": {
+    "commands": [
+            {
+        "CreateCommand": {
+          "templateId": "2fa7fec894ed2f78a52c03d35cd2bbd283dd2f415fd6bf40510c50a6445bbd2b:IouTrade:IouTrade",
+          "createArguments": {
+            "buyer": "Alice::1220c2ed8401363794d32ad954d9169bb0b8e993df48dd45b2b890b2ac6f4d37a150",
+            "seller": "Bob::1220c2ed8401363794d32ad954d9169bb0b8e993df48dd45b2b890b2ac6f4d37a150",
+            "baseIouCid": "0017fde83fda4a7862da5a0b0e0bbfb9f54664f12200a4073e1eaf88fdc3c52b09ca111220af1c6c9dad3baf400afe698cb2f7d41e26eb38d9297fcf7650e414db349ed000",
+            "baseIssuer": "EUR_Bank::1220c2ed8401363794d32ad954d9169bb0b8e993df48dd45b2b890b2ac6f4d37a150",
+            "baseCurrency": "EUR",
+            "baseAmount": "100.0",
+            "quoteIssuer": "USD_Bank::1220c2ed8401363794d32ad954d9169bb0b8e993df48dd45b2b890b2ac6f4d37a150",
+            "quoteCurrency": "USD",
+            "quoteAmount": "110.0"
+          }
+        }
+      }
+    ],
+    "userId": "alice-user",
+    "commandId": "trade-proposal-1",
+    "actAs": [
+      "Alice::1220c2ed8401363794d32ad954d9169bb0b8e993df48dd45b2b890b2ac6f4d37a150"
+    ]
+  }
+}  
